@@ -16,3 +16,18 @@ Here are some ideas to get you started:
 -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pushpa-kumari-0220a32a9/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/KeJCh46ZWQ/)
+# Hi, I'm Pushpa 👋
+### Frontend Developer | Learning React
+
+- 🌱 Currently learning React and JavaScript
+- 💻 Working on a Zerodha Clone project
+- 🎯 Goal: Become a Frontend Developer
+
+## Skills
+HTML | CSS | Bootstrap | JavaScript | React | Git | GitHub
+
+## Projects
+### Zerodha Clone
+A stock trading website clone made with React and Bootstrap.
+
+---
